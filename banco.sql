@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS produto (
+    id SERIAL PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    preco NUMERIC(12,2) NOT NULL CHECK (preco >= 0)
+);

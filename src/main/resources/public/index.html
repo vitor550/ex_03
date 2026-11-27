@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de produtos</title>
+</head>
+<body>
+    <h1>Cadastro de produtos</h1>
+
+    <h2>Inserir produto</h2>
+    <form action="/inserir" method="post">
+        <label>Nome: <input name="nome" maxlength="100" required></label>
+        <label>Preço: <input type="number" name="preco" min="0" step="0.01" required></label>
+        <button type="submit">Inserir</button>
+    </form>
+
+    <h2>Atualizar produto</h2>
+    <form action="/atualizar" method="post">
+        <label>ID: <input type="number" name="id" min="1" required></label>
+        <label>Nome: <input name="nome" maxlength="100" required></label>
+        <label>Preço: <input type="number" name="preco" min="0" step="0.01" required></label>
+        <button type="submit">Atualizar</button>
+    </form>
+
+    <h2>Excluir produto</h2>
+    <form action="/excluir" method="post">
+        <label>ID: <input type="number" name="id" min="1" required></label>
+        <button type="submit">Excluir</button>
+    </form>
+
+    <h2>Produtos cadastrados</h2>
+    <table border="1">
+        <thead>
+            <tr><th>ID</th><th>Nome</th><th>Preço</th></tr>
+        </thead>
+        <tbody>
+            <!-- PRODUTOS -->
+        </tbody>
+    </table>
+</body>
+</html>
